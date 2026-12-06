@@ -1,6 +1,8 @@
-# nv_word_counter
+[Home](https://peter88213.github.io/novelibre-en/) > nv_word_counter plugin
 
-The [novelibre](https://github.com/peter88213/novelibre/) Python program helps authors organize novels.  
+---
+
+The [novelibre](https://peter88213.github.io/novelibre-en/) Python program helps authors organize novels.  
 
 *nv_word_counter* is a plugin providing a customizable word counter. 
 
@@ -8,7 +10,7 @@ The [novelibre](https://github.com/peter88213/novelibre/) Python program helps a
 
 ## Requirements
 
-- [novelibre](https://github.com/peter88213/novelibre/) version $ApiVersion+
+- [novelibre](https://peter88213.github.io/novelibre-en/) version $ApiVersion+
 
 ## Download and install
 
@@ -19,7 +21,8 @@ Download the latest release [nv_word_counter_v$Version.pyz](https://github.com/p
 - Launch *nv_word_counter_v$Version.pyz* by double-clicking (Windows desktop),
 - or execute `python nv_word_counter_v$Version.pyz` (Windows), resp. `python3 nv_word_counter_v$Version.pyz` (Linux) on the command line.
 
-> [!IMPORTANT]
+> **Important**
+>
 > Many web browsers recognize the download as an executable file and offer to open it immediately. 
 > This starts the installation under Windows.
 > 
