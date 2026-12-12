@@ -11,6 +11,7 @@
 - Refactored the code
 
 API: 5.63
+
 Based on novelibre 5.63.2
 
 
@@ -19,6 +20,7 @@ Based on novelibre 5.63.2
 - Refactored the code for better maintainability.
 
 API: 5.50
+
 Based on novelibre 5.50.0
 
 
